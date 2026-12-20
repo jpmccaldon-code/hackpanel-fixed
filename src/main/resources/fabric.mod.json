@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "hackpanel",
+  "version": "${version}",
+  "name": "Hack Panel",
+  "description": "Client-side utility panel. Press Right Shift to open and click buttons to toggle modules. For single-player and servers that allow it.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.hackpanel.HackPanelClient"] },
+  "mixins": ["hackpanel.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hackpanel.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["XrayMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
